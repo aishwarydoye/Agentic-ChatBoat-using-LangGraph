@@ -1,0 +1,12 @@
+python-dotenv
+langgraph
+langchain-groq
+langchain
+streamlit
+langgraph-checkpoint-sqlite
+langchain-tavily
+langchain-text-splitters 
+pypdf 
+faiss-cpu
+langchain-google-genai
+langchain-community
